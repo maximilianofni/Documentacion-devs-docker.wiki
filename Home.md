@@ -7,8 +7,8 @@
 * Descarga: https://hub.docker.com/editions/community/docker-ce-desktop-windows/
 
 ## Tutoriales
-Pelado Nerd: https://www.youtube.com/watch?v=CV_Uf3Dq-EU
-Albert Coronado: https://www.youtube.com/watch?v=cr2in3rHqRY
+* Pelado Nerd: https://www.youtube.com/watch?v=CV_Uf3Dq-EU
+* Albert Coronado: https://www.youtube.com/watch?v=cr2in3rHqRY
 
 ## Comandos frecuentes de Docker
 
