@@ -24,8 +24,4 @@
 * docker build crea imagen de un Dockerfile.
 * docker rmi remueve una imagen.
 
-## Troubleshooting
-Windows 10
-Si el usuario no tiene permisos(se muesta el error The current user is not in the 'docker-users' group. Add yourself to the 'docker-users' group and then log out and back in to Windows.) ejecutar:
 
-net localgroup docker-users carpeta\NOMBRE_DE_USUARIO /add
